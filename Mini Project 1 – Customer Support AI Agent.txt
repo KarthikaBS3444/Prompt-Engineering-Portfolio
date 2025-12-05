@@ -1,0 +1,18 @@
+Project Title
+
+Customer Support AI Agent – Using Prompt Engineering
+
+📌 Project Description
+
+This project demonstrates how prompt engineering can optimize AI-generated customer support responses.
+The goal was to transform a basic AI reply into a professional, empathetic message that reduces customer frustration and rebuilds trust.
+The project used Role Prompting + Self-Critique + Constraint Prompting to improve the output quality.
+
+📌 Tools Used
+
+ChatGPT (LLM)
+Prompt Engineering Templates
+
+📌 Final AI-Optimized Customer Response
+
+Thank you for bringing this to our attention, and I’m truly sorry the shoes arrived in that condition. I completely understand how disappointing it must be to receive something that doesn’t match your expectations, especially when you were looking forward to using it. Please be assured that situations like this are extremely rare, and we are committed to making it right as quickly as possible. We can send you a brand-new replacement or issue a full refund based on what feels best for you. To move forward, kindly share your order number, and we’ll take immediate action to resolve this without any delay. We appreciate your patience and trust, and we’re here to support you every step of the way. Have a wonderful day ahead, and we look forward to helping you shortly.
